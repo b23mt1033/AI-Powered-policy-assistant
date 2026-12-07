@@ -1,0 +1,55 @@
+EMPLOYEE LEAVE POLICY
+Version: 1.0
+Effective date: 2026-01-01
+Department: Human Resources
+Document ID: HR-002
+Status: Approved
+
+Section 1: Annual Leave
+
+Every full-time employee is entitled to 24 days
+of annual leave per calendar year.
+
+Annual leave requests must be submitted at least
+7 days in advance.
+
+A maximum of 10 unused annual leave days can be
+carried forward to the next calendar year.
+
+Section 2: Sick Leave
+
+Employees are entitled to 12 days of paid sick leave
+per calendar year.
+
+A medical certificate is required when sick leave
+exceeds 3 consecutive working days.
+
+Section 3: Casual Leave
+
+Employees are entitled to 8 days of casual leave
+per calendar year.
+
+Casual leave cannot be carried forward.
+
+Section 4: Maternity Leave
+
+Eligible employees are entitled to 26 weeks of
+paid maternity leave under this synthetic policy.
+
+Section 5: Paternity Leave
+
+Eligible employees are entitled to 15 days
+of paid paternity leave.
+
+Section 6: Leave Approval
+
+All planned leave requests require approval from
+the reporting manager.
+
+Emergency leave must be communicated to the
+reporting manager as soon as reasonably possible.
+
+Section 7: Unpaid Leave
+
+Unpaid leave requires approval from both the
+reporting manager and the Human Resources department.
