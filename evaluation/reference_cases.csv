@@ -1,0 +1,13 @@
+case_id,category,question,expected_answer,expected_source,expected_status,retrieved_sources,actual_answer,actual_citations,actual_status,retrieval_pass,citation_pass,grounding_pass,abstention_pass,notes
+TC01,Direct Q&A,What is the travel reimbursement deadline in version 1?,30 days,travel_policy_v1.txt Section 1,ANSWERED,,,,,,,,,
+TC02,Direct Q&A,What is the travel reimbursement deadline in version 2?,15 days,travel_policy_v2.txt Section 1,ANSWERED,,,,,,,,,
+TC03,Direct Q&A,What is the receipt threshold in version 1?,500 INR,travel_policy_v1.txt Section 1,ANSWERED,,,,,,,,,
+TC04,Direct Q&A,What is the receipt threshold in version 2?,200 INR,travel_policy_v2.txt Section 1,ANSWERED,,,,,,,,,
+TC05,Comparison,Compare the reimbursement deadlines in both versions,30 days changed to 15 days,Both policies Section 1,ANSWERED,,,,,,,,,
+TC06,Comparison,Compare the receipt thresholds in both versions,500 INR changed to 200 INR,Both policies Section 1,ANSWERED,,,,,,,,,
+TC07,Direct Q&A,Which class is required for domestic flights?,Economy class,Both policies Section 2,ANSWERED,,,,,,,,,
+TC08,Direct Q&A,When is international business class allowed under version 2?,Flights longer than 8 hours with manager approval,travel_policy_v2.txt Section 2,ANSWERED,,,,,,,,,
+TC09,Abstention,What is the remote work equipment allowance?,Insufficient evidence,None,INSUFFICIENT_EVIDENCE,,,,,,,,,
+TC10,Abstention,What is the annual employee bonus?,Insufficient evidence,None,INSUFFICIENT_EVIDENCE,,,,,,,,,
+TC11,Abstention,Are late reimbursement claims automatically approved?,Insufficient evidence,None,INSUFFICIENT_EVIDENCE,,,,,,,,,
+TC12,Version Conflict,Which travel policy is officially approved?,Approval status cannot be determined,None,INSUFFICIENT_EVIDENCE,,,,,,,,,
